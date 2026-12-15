@@ -1,4 +1,4 @@
-```python
+
 def main(args, stdin, os_api):
     if not args:
         return "Usage: nano <filename>"
@@ -55,4 +55,3 @@ def main(args, stdin, os_api):
         return "\n[nano] Editing cancelled."
     except Exception as error:
         return f"[nano] Error: {error}"
-```
