@@ -1,0 +1,14 @@
+{
+  "packages": {
+    "fetch": {
+      "version": "1.0.0",
+      "description": "System information utility for MiniOS",
+      "url": "https://raw.githubusercontent.com/itryteam/minios/main/packages/fetch.py"
+    },
+    "nano": {
+      "version": "1.0.0",
+      "description": "Simple VFS text editor",
+      "url": "https://raw.githubusercontent.com/itryteam/minios/main/packages/nano.py"
+    }
+  }
+}
