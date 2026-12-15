@@ -1,4 +1,3 @@
-```python
 import platform
 import os
 from datetime import datetime
@@ -38,4 +37,3 @@ def main(args, stdin, os_api):
     ]
 
     return "\n".join(lines)
-```
