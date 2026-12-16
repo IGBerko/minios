@@ -5,6 +5,11 @@
       "description": "System information utility for MiniOS",
       "url": "https://raw.githubusercontent.com/IGBerko/minios/refs/heads/main/packages/fetch.py"
     },
+    "mde": {
+      "version": "1.0.0",
+      "description": "Mini Desktop!",
+      "url": "https://raw.githubusercontent.com/IGBerko/minios/refs/heads/main/packages/mde.py"
+    },
     "nano": {
       "version": "1.0.0",
       "description": "Simple VFS text editor",
